@@ -1,5 +1,5 @@
 # Version 0.2.0
-* Shortcuts and menus
+* Shortcuts and menus [#27](../issues/27)
 * Settings management
 * Automatically reconnect
 * Hide emotes
