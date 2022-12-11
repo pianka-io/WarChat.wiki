@@ -1,9 +1,9 @@
 # Version 0.2.0
 * Shortcuts and menus [#27](../issues/27)
-* Settings management
-* Automatically reconnect
-* Hide emotes
-* Channel tree fix
+* Settings management [#28](../issues/28)
+* Automatically reconnect [#29](../issues/29)
+* Hide emotes [#30](../issues/30)
+* Channel tree fix [#22](../issues/22)
 
 # Version 0.3.0
 * Friends list management
