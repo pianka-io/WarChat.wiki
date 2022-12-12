@@ -1,4 +1,4 @@
-# Version 0.2.0 (released)
+# Version 0.2.0 _(released)_
 * Shortcuts and menus ~~[#27](../issues/27)~~
 * Settings management ~~[#28](../issues/28)~~
 * Automatically reconnect ~~[#29](../issues/29)~~
