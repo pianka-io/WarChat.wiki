@@ -1,1 +1,7 @@
-# Guide
+# Installation
+
+## Windows
+
+## macOS
+
+## Linux
