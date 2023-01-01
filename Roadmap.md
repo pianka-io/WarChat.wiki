@@ -5,7 +5,7 @@
 * Hide emotes ~~[#30](../issues/30)~~
 * Channel tree fix ~~[#22](../issues/22)~~
 
-# Version 0.3.0
+# Version 0.3.0 _(released)_
 * Friends list management ~~[#40](../issues/40)~~
 * Whisper direct messages ~~[#41](../issues/41)~~
 * Message of the day screen ~~[#42](../issues/42)~~
